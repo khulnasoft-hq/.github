@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/khulnasoft-hq/.github/main/profile/assets/khulnasoft-app-icon.png" alt="KhulnaSoft, Ltd" width="180"/>
+<img src="https://raw.githubusercontent.com/khulnasoft-hq/.github/main/profile/assets/khulnasoft-app-icon.png" alt="KhulnaSoft, Ltd"/>
 
 **Precision software engineering, developer tooling & cloud-native infrastructure.**
 
