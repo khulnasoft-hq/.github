@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" fill="none">
+  <defs><linearGradient id="kFold" x1="72" y1="38" x2="106" y2="74" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#6AD3FF"/><stop offset="100%" stop-color="#2563EB"/></linearGradient></defs>
+  <g transform="translate(8,12) scale(1.0)">
+    <path d="M30 10L6 36L30 62" stroke="#0F172A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M90 10L114 36L90 62" stroke="#0F172A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="42" y="10" width="11" height="52" rx="2" fill="#0F172A"/>
+    <path d="M53 36L77 10H64L46 31L53 36Z" fill="#0F172A"/>
+    <path d="M53 34L79 62H65L46 40L53 34Z" fill="url(#kFold)"/>
+  </g>
+  <text x="140" y="62" font-family="'Plus Jakarta Sans','Segoe UI',Arial,sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">Khulna<tspan fill="#38BDF8">Soft</tspan><tspan font-weight="500" opacity="0.85">, Ltd</tspan></text>
+</svg>
